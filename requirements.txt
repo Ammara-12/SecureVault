@@ -1,0 +1,4 @@
+Flask>=3.0
+Flask-WTF>=1.2
+cryptography>=42
+pyotp>=2.9
